@@ -8,6 +8,6 @@ Intention:
 Parts used:
 - Arduino UNO (Seeeduino Lotus)
 - Grove OLED Display 0.96 inch
-- Grove Temperature & Humidity Sensor (DHT20) (uncertain)
+- Grove Temperature & Humidity Sensor (I believe DHT20)
 
 IDE used: VSCode with PlatformIO extension
