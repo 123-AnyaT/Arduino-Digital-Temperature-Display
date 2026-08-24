@@ -9,3 +9,5 @@ Parts used:
 - Arduino UNO (Seeeduino Lotus)
 - Grove OLED
 - Grove Temperature and Temperature Sensor
+
+IDE used: VSCode with PlatformIO extension
