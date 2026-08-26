@@ -10,7 +10,7 @@ Intention:
 Parts used:
 - Arduino UNO (Seeeduino Lotus)
 - Screen to display temperature: Grove OLED Display 0.96 inch
-- Device to take temperature: Grove Temperature & Humidity Sensor (DHT11)
+- Device to take temperature: Grove Temperature & Humidity Sensor (DHT20)
 - Grove Button
 
 These are from the Grove Beginner Kit and the modules have not been broken out.  Therefore, no consideration has been made to the wiring.
