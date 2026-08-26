@@ -2,10 +2,9 @@
 #include "U8g2lib.h"
 #include "DHT.h"
 
-#define DHTPIN 3
-#define DHTTYPE DHT11
+#define DHTTYPE DHT20
 
-DHT dht(DHTPIN, DHTTYPE);
+DHT dht(DHTTYPE);
 U8G2_SSD1306_128X64_ALT0_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 
 void setup()
@@ -16,7 +15,7 @@ void setup()
 
 void loop()
 {
-  float temperature = dht.readTemperature(); 
+  float temperature = dht.readTemperature(false);
   
   u8g2.clearBuffer();
   u8g2.setFont(u8g2_font_helvR24_tf); // Adobe X11 license
